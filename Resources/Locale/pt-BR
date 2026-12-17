@@ -1,21 +1,22 @@
-﻿# auxiliary support
-cm-job-name-aso = Auxiliary Support Officer
-cm-job-description-aso = Coordinate the intelligence department, and assist the Executive Officer.
-cm-job-prefix-aso = ASO
-CMJobAuxiliarySupportOfficer = Auxiliary Support Officer
-cm-job-name-dropship-pilot = Dropship Pilot
-cm-job-description-dropship-pilot = Transport troops via the dropship and provide medevac. Make sure no invaders get onto your assigned Dropship.
-cm-job-prefix-dropship-pilot = DP
-CMJobPilotDropship = Dropship Pilot
-cm-job-name-gunship-pilot = Pilot Officer
-cm-job-description-gunship-pilot = Maintain the dropship, and use it to provide Close Air Support and transport to the marine section.
-cm-job-prefix-gunship-pilot = GP
-CMJobPilotGunship = Gunship Officer
-cm-job-name-dcc = Dropship Crew Chief
-cm-job-description-dcc = Assist the pilot and maintain the ship's dropship as well as the dropship's wounded.
-cm-job-prefix-dcc = DCC
-CMJobDropshipCrewChief = Dropship Crew Chief
-cm-job-name-intel = Intelligence Officer
-cm-job-description-intel = Recover intelligence objects from groundside, process, and gain tech points to support the operation by OB warhead, dropship points or requisition supply.
-cm-job-prefix-intel = IO
-CMJobIntelOfficer = Intelligence Officer
+rmc-ghost-role-information-bureau-rules =
+    You are a [color=cyan][bold]member of the Colony Marshal Bureau[/bold][/color]. You may or may not be hostile to the marines, depending on admin instructions.
+    You don't remember any of your previous life, and you don't remember anything you learned as a ghost.
+    You are allowed to remember knowledge about the game in general, such as how to cook, how to use objects, etc.
+    You are absolutely [color=red]NOT[/color] allowed to remember, say, the name, appearance, etc. of your previous character.
+rmc-ghost-role-information-bureau-marshal-description = Get your instructions from the CMB Office and carry out your orders. Do not enforce or override Marine Law on a Marine Ship unless requested.
+rmc-ghost-role-information-bureau-observer-description = Monitor and Document the treatment of interstellar beings within the UNS Ship. Ensure the rights of interstellar beings are being followed, and provide medical treatment where needed.
+rmc-ghost-role-information-icb-description = Oversee trade operations, enforce regulations, and investigate potential smuggling or black market activity. You are expected to collaborate with CMB deputies and ensure compliance with interstellar trade laws.
+rmc-ghost-name-bureau-marshal = CMB Marshal (Friendly)
+rmc-job-name-bureau-marshal = CMB Marshal
+rmc-job-prefix-bureau-marshal = CMB MAR
+rmc-ghost-name-bureau-deputy = CMB Deputy (Friendly)
+rmc-job-name-bureau-deputy = CMB Deputy
+rmc-job-prefix-bureau-deputy = CMB DEP
+rmc-job-name-bureau-riot-control-team-leader = CMB Riot Control Team Leader
+rmc-job-prefix-bureau-riot-control-team-leader = CMB RCTL
+rmc-ghost-name-bureau-observer = Interstellar Life Rights Observer (Friendly)
+rmc-job-name-bureau-observer = Interstellar Life Rights Observer
+rmc-job-prefix-bureau-observer = ILR
+rmc-ghost-name-icb = Interstellar Commerce Bureau Liaison (Friendly)
+rmc-job-name-icb = Interstellar Commerce Bureau Liaison
+rmc-job-prefix-icb = ICB
