@@ -1,66 +1,31 @@
-rmc-announcement-author = Command
-rmc-announcement-author-shipside = Command Ship
-rmc-announcement-author-highcommand = High Command
-rmc-announcement-author-queen-mother = The Queen Mother
-# CMU14: amber replaces upstream red
-rmc-announcement-message = [font size=16][bold][color=#CECECE]{ $author } Priority Announcement[/color][/bold][/font][font size=16][color=#FFB454]
-    
-    { $message }
+﻿rmc-hands-emotes-highfive-attempt-self = You raise your hand out for a high five from {$target}.
+rmc-hands-emotes-highfive-attempt = { $ent } raises { POSS-ADJ($ent) } hand out for a high five from { $target }.
+rmc-hands-emotes-highfive-self = You give { $target } a high five!
+rmc-hands-emotes-highfive = { $ent } gives { $target } a high five!
+rmc-hands-emotes-hug-self = You give { $target } a hug!
+rmc-hands-emotes-hug = { $ent } gives { $target } a hug!
+rmc-hands-emotes-hug-attempt-self = You raise your arms out for a hug from { $target }.
+rmc-hands-emotes-hug-attempt = { $ent } raises { POSS-ADJ($ent) } arms out for a hug from { $target }.
+rmc-hands-emotes-fistbump-self = You give { $target } a fistbump!
+rmc-hands-emotes-fistbump = { $ent } gives { $target } a fistbump!
+rmc-hands-emotes-fistbump-attempt-self = You raise your fist out for a fistbump from { $target }.
+rmc-hands-emotes-fistbump-attempt = { $ent } raises { POSS-ADJ($ent) } fist out for a fistbump from { $target }.
+rmc-hands-emotes-tailswipe-self = We clash our tail with { $target }!
+rmc-hands-emotes-tailswipe = { $ent } clashes their tail with { $target }!
+rmc-hands-emotes-tailswipe-attempt-self = We raise our tail out for a tail swipe from { $target }.
+rmc-hands-emotes-tailswipe-attempt = { $ent } raises their tail out for a swipe from { $target }.
+rmc-hands-emotes-left-hanging = You were left hanging!
+rmc-hands-emotes-fistbump-perform = Perform a fistbump
+rmc-hands-emotes-highfive-perform = Perform a high five
+rmc-hands-emotes-hug-perform = Give a hug
+rmc-hands-emotes-tailswipe-perform = Perform a tail swipe
+rmc-hands-emotes-get-closer = Get closer.
+rmc-patting-success-generic = You pat { $target } on the back.
+rmc-patting-success-generic-others = { $user } pats { $target } on the back.
+rmc-patting-success-generic-target = { $user } pats you on the back.
 # CMU14
-rmc-announcement-message-signed = [font size=16][bold][color=#CECECE]{ $author } Priority Announcement[/color][/bold][/font][font size=16][color=#FFB454]
-    
-    { $message }[italic]
-    
-    Signed by,
-    { $name }[/italic][/color][/font]
-# CMU14
-rmc-announcement-message-raw = [font size=16][bold][color=#CECECE]{ $author }[/color][/bold][/font][font size=16][color=#FFB454]
-    
-    { $message }
-# CMU14
-rmc-announcement-ares-message = [color=#CECECE][font size=16][bold]APOLLO MK.II - Priority Operational Broadcast[/bold][/font][/color][color=#FFB454][font size=16][bold]
-    
-    { $message }[/bold][/font][/color]
-rmc-announcement-ares-lz-designated =
-    Command Order Issued:
-    
-    { $name } has been designated as the primary landing zone.
-# CMU14
-rmc-announcement-ares-online = [color=#CECECE][font size=16][bold]APOLLO Central A.I. - System Online[/bold][/font][/color][color=#FFB454][font size=16][bold]
-    
-    { $message }[/bold][/font][/color]
-# CMU14
-rmc-announcement-ares-map = [color=#CECECE][font size=16][bold]{ $ship }[/bold][/font][/color][color=#FFB454][font size=16][bold]
-    
-    { $message }[/bold][/font][/color]
-rmc-announcement-cooldown = Please allow at least { $seconds } seconds to pass between announcements
-# CMU14: amber replaces upstream red
-rmc-announcement-dropship-message = [color=#CECECE][font size=16][bold]Dropship Alert[/bold][/font][/color][color=#FFB454][font size=16][bold]
-    
-    { $message }[/bold][/font][/color]
-rmc-announcement-anti-air = [color=#CECECE][font size=16][bold]IX-50 MGAD System[/bold][/font][/color][color=red][font size=16][bold]
-    
-    { $message }[/bold][/font][/color]
-# CMU14
-rmc-announcement-emergency-dropship-crash = [font size=14][bold][color=#CECECE]EMERGENCY[/color][/bold][/font][font size=16][color=#FFB454]
-    DROPSHIP ON COLLISION COURSE. CRASH IMMINENT.[/color][/font]
-# CMU14
-rmc-announcement-delta = [color=#CECECE][font size=16][bold]SELF-DESTRUCT SYSTEMS ACTIVE[/bold][/font][/color]\n[color=#FFB454][font size=16][bold]DANGER, THE EMERGENCY DESTRUCT SYSTEM IS NOW ACTIVATED.[/bold][/font][/color]\n[color=#FFB454][font size=16][bold]PROCEED TO THE SELF-DESTRUCT CHAMBER FOR CONTROL ROD INSERTION.[/bold][/font][/color]
-rmc-announcement-general-quarters = ATTENTION! GENERAL QUARTERS. ALL HANDS, MAN YOUR BATTLESTATIONS.
-rmc-announcement-dropship-hijack = Unscheduled dropship departure detected from operational area. Hijack likely. Shutting down autopilot.
-# CMU14: human hijack announcement.
-rmc-announcement-dropship-hijack-human = Hostile personnel have hijacked a dropship. All personnel, prepare to repel boarders.
-rmc-announcement-dropship-hijack-hive = The Queen has commanded the metal bird to depart for the metal hive in the sky! Rejoice!
-# CMU14: amber replaces upstream red
-rmc-announcement-ares-command = [color=#CECECE][font size=16][bold]APOLLO MK.II[/bold][/font][/color][color=#FFB454][font size=16]
-    
-    { $message }[/font][/color]
-# CMU14
-rmc-announcement-unidentified-lifesigns = [color=#CECECE][font size=16][bold]Unidentifled lifesigns[/bold][/font][/color][color=#FFB454][font size=16][bold]
-    
-    Unidentified lifesigns ({ $count }) detected onboard the dropship { $name }. Recommendation: lockdown of exterior access ports, including ducting and ventilation.[/bold][/font][/color]
-rmc-announcement-shipside-header = Please write a message to announce to the crew
-# CMU14: Queen Mother psychic directive
-cmu-announcement-queen-mother = [font size=16][bold][color=#C9A7EA]Queen Mother Psychic Directive[/color][/bold][/font][font size=16][color=#D6DCE0]
-    
-    { $message }[/font][/color]
+rmc-hands-emotes-handshake-attempt-self = You extend your hand out for a handshake from { $target }.
+rmc-hands-emotes-handshake-attempt = { $ent } extends { POSS-ADJ($ent) } hand out for a handshake from { $target }.
+rmc-hands-emotes-handshake-self = You shake { $target }'s hand!
+rmc-hands-emotes-handshake = { $ent } shakes { $target }'s hand!
+rmc-hands-emotes-handshake-perform = Perform a handshake
