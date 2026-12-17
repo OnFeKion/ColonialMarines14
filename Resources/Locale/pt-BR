@@ -1,9 +1,8 @@
-rmc-mentor-imaginary-friend-verb = Imaginary Friend
-rmc-mentor-imaginary-friend-confirmation-title = Become Imaginary Friend
-rmc-mentor-imaginary-friend-confirmation-text =
-    You are about to become an imaginary friend. You will only be visible to the player controlling the targeted entity.
-    If the target isn't Xeno, name and custom appearance will be based on your character with their Advisor set to high.
-rmc-mentor-imaginary-friend-confirmation-confirm = Use Custom Appearance
-rmc-mentor-imaginary-friend-confirmation-confirm-default = Use Default Appearance
-rmc-mentor-imaginary-friend-confirmation-cancel = Cancel
-rmc-mentor-imaginary-friend-became = You are now an imaginary friend of { $target }.
+﻿cm-ghost-window-title = Are you sure you want to ghost?
+cm-ghost-window-text =
+    Are you -sure- you want to ghost? You are alive.
+    If you ghost, [bold][color=red]you won't be able to return to your body.[/color][/bold]
+    You can't change your mind so choose wisely!
+cm-ghost-window-stay = Stay in body
+cm-ghost-ghost = Ghost
+rmc-ghost-gui-toggle-lighting-manager-popup-halfbright = Half-bright mode.
