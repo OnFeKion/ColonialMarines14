@@ -1,6 +1,2 @@
-﻿# cmu edit start: lore names
-cm-access-xeno = Xenomorph
-cm-access-xeno-queen = Xenomorph Queen
-
-# cmu edit end
-
+rmc-xeno-acid-blood-target-self = You are splattered with sizzling blood! IT BURNS!
+rmc-xeno-acid-blood-target-others = The { $target } is scalded with hissing green blood!
