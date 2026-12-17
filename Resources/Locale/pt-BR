@@ -1,59 +1,49 @@
-﻿reagent-name-rmcgenerictoxin = Generic Toxin
-reagent-desc-rmcgenerictoxin = General identification for many similar toxins, sometimes created as a byproduct through chemical reactions.
-reagent-name-rmcmolecularacid = Diluted Molecular Acid
-# cmu edit start: lore names
-reagent-desc-rmcmolecularacid = An acid of unknown composition, this sample doesn't seem to be as dangerous those found within Xenomorph bloodstreams.
-
-# cmu edit end
-
-rmc-body-stings = Your body stings slightly.
-reagent-name-rmclexorin = Lexorin
-reagent-desc-rmclexorin = Lexorin is an extremely dangerous compound that damages tissue and paralyzes the lungs, effectively stopping respiration. Can be deadly in even small doses. Lexorin is effectively countered by variants of dexalin.
-reagent-name-rmcmindbreakertoxin = Mindbreaker Toxin
-reagent-desc-rmcmindbreakertoxin = A powerful hallucinogenic compound that is illegal under Marine Law. Causes extreme hallucinations and is very addictive. Formerly known as LSD.
-reagent-name-rmcblackgoo = Black Goo
-reagent-desc-rmcblackgoo = A strange substance of unknown origin. . .
-reagent-name-rmc-chloral-hydrate = Chloral Hydrate
-reagent-desc-rmc-chloral-hydrate = Chloral hydrate was the first synthetically produced sedative-hypnotic drug. It is a powerful sedative which causes near instant sleepiness, but can be deadly in large quantities. Often used together with other anesthetics for surgical procedures.
-reagent-name-rmc-xenoalch-brute = Sagunine
-# cmu edit start: lore names
-reagent-desc-rmc-xenoalch-brute = A xenomorph alchemical toxin that causes brute trauma and breaks down brute medicines.
-
-# cmu edit end
-
-reagent-name-rmc-xenoalch-burn = Cholinine
-# cmu edit start: lore names
-reagent-desc-rmc-xenoalch-burn = A xenomorph alchemical toxin that causes caustic burns and breaks down burn medicines.
-
-# cmu edit end
-
-reagent-name-rmc-xenoalch-pain = Noctine
-# cmu edit start: lore names
-reagent-desc-rmc-xenoalch-pain = A xenomorph alchemical toxin that increases pain and breaks down painkillers.
-
-# cmu edit end
-
-reagent-name-rmc-xenoalch-fire = Pyrinine
-# cmu edit start: lore names
-reagent-desc-rmc-xenoalch-fire = A xenomorph alchemical toxin that overheats the victim.
-
-# cmu edit end
-
-reagent-name-rmc-xenoalch-bloodloss = Vapinine
-# cmu edit start: lore names
-reagent-desc-rmc-xenoalch-bloodloss = A xenomorph alchemical toxin that destroys blood in the victim's bloodstream.
-
-# cmu edit end
-
-reagent-name-rmc-xenoalch-freeze = Crynine
-# cmu edit start: lore names
-reagent-desc-rmc-xenoalch-freeze = A xenomorph alchemical toxin that chills the victim and breaks down cryogenic medicines.
-
-# cmu edit end
-
-reagent-name-rmc-xenoalch-purge = Xenosterine
-# cmu edit start: lore names
-reagent-desc-rmc-xenoalch-purge = A xenomorph alchemical toxin that strips non-toxic chemicals from the victim's bloodstream.
-
-# cmu edit end
-
+﻿cm-burn-kit-user-popup = You cover the burns on {$target} with regenerative membrane.
+cm-burn-kit-target-popup = { $user } covers your burns with regenerative membrane.
+cm-burn-kit-others-popup = { $user } covers the burns on { $target } with regenerative membrane.
+cm-burn-kit-none-self-popup = You have no burns.
+cm-burn-kit-none-other-popup = There are no burns on { $target }.
+cm-trauma-kit-user-popup = You clean and seal the wounds on { $target } with bioglue.
+cm-trauma-kit-target-popup = { $user } cleans and seals your wounds with bioglue.
+cm-trauma-kit-others-popup = { $user } cleans and seals the wounds on { $target } with bioglue.
+cm-trauma-kit-none-self-popup = You have no wounds.
+cm-trauma-kit-none-other-popup = There are no wounds on { $target }.
+cm-gauze-user-popup = You bandage { $target }.
+cm-gauze-target-popup = { $user } bandages you.
+cm-gauze-others-popup = { $user } bandages { $target }.
+cm-gauze-none-self-popup = You have no wounds.
+cm-gauze-none-other-popup = There are no wounds on { $target }.
+cm-ointment-user-popup = You salve the burns on { $target }.
+cm-ointment-target-popup = { $user } salves your burns.
+cm-ointment-others-popup = { $user } salves the burns on { $target }.
+cm-ointment-none-self-popup = You have no burns.
+cm-ointment-none-other-popup = There are no burns on { $target }.
+cm-surgical-line-user-popup = You suture the wounds on { $target }.
+cm-surgical-line-target-popup = { $user } sutures your wounds.
+cm-surgical-line-others-popup = { $user } sutures the wounds on { $target }.
+cm-surgical-line-start-target-popup = { $user } is trying to suture your wounds.
+cm-surgical-line-finish-user-popup = You finish suturing the wounds on { $target }.
+cm-surgical-line-finish-target-popup = { $user } finishes suturing your wounds.
+cm-surgical-line-finish-others-popup = { $user } finishes suturing the wounds on { $target }.
+cm-surgical-line-none-self-popup = You have no wounds.
+cm-surgical-line-none-other-popup = There are no wounds on { $target }.
+cm-synthgraft-user-popup = You graft the burns on { $target }.
+cm-synthgraft-target-popup = { $user } grafts your burns.
+cm-synthgraft-others-popup = { $user } grafts the burns on { $target }.
+cm-synthgraft-start-target-popup = { $user } is trying to graft your burns.
+cm-synthgraft-finish-user-popup = You finish grafting the burns on { $target }.
+cm-synthgraft-finish-target-popup = { $user } finishes grafting your burns.
+cm-synthgraft-finish-others-popup = { $user } finishes grafting the burns on { $target }.
+cm-synthgraft-none-self-popup = You have no burns.
+cm-synthgraft-none-other-popup = There are no burns on { $target }.
+cm-wounds-already-treated-self-popup = Your wounds have already been treated.
+cm-wounds-already-treated-target-popup = The wounds on { $target } have already been treated.
+cm-burns-already-treated-self-popup = Your burns have already been treated.
+cm-burns-already-treated-target-popup = The burns on { $target } have already been treated.
+cm-wounds-brackets-translators-note = { "{ }" } = Untreated
+cm-wounds-failed-unskilled = You don't know how to use { THE($treater) }!
+cm-wounds-failed-not-enough = You don't have enough { $treater }!
+cm-wounds-open-cut = { $target } is cut open, you'll need more than a { $treater }!
+cm-wounds-cannot-treat = { THE($treater) } cannot treat these wounds!
+cm-wounds-already-treated = The wounds on { $target } have already been treated!
+cm-wounds-start-fumbling = You start fumbling with { THE($name) }.
