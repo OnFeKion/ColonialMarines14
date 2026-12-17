@@ -1,45 +1,45 @@
-cmd-rmcdeletecommendations-desc = Deletes commendations by round, giver, receiver, or id.
-cmd-rmcdeletecommendations-help =
-    Usage:
-    rmcdeletecommendations id <commendationId>
-      - Deletes a single commendation by id
-    
-    rmcdeletecommendations round <roundId> <type>
-      - Deletes all commendations for a specific round and type
-      - type: type commendation filter
-    
-    rmcdeletecommendations round <roundId> <type> giver <usernameOrId>
-      - Deletes commendations in a round and type given by a player
-      - type: type commendation filter
-    
-    rmcdeletecommendations round <roundId> <type> receiver <usernameOrId>
-      - Deletes commendations in a round and type received by a player
-      - type: type commendation filter
+# Give Commendation Command
+cmd-rmcgivecommendation-desc = Awards a medal or jelly to a player
+# cmu edit start: lore names
+cmd-rmcgivecommendation-help =
+    Usage: rmcgivecommendation <giverName> <receiver> <receiverName> <type> <commendationType> <citation> [roundId]
+    Arguments:
+    giverName: who is giving IC the award (MUST use quotes if contains spaces)
+    receiver: player username or UserId
+    receiverName: character name (MUST use quotes if contains spaces)
+    type: medal or jelly
+    commendationType: a number (use tab completion to see available types)
+    citation: the reason for the award (MUST be in quotes)
+    roundId: round number, defaults to current round (optional)
     
     Examples:
-      rmcdeletecommendations id 128
-      rmcdeletecommendations round 42 medal
-      rmcdeletecommendations round 42 jelly giver PlayerName
-      rmcdeletecommendations round 42 medal receiver PlayerName
-cmd-rmcdeletecommendations-invalid-arguments = Incorrect arguments!
-cmd-rmcdeletecommendations-invalid-round-id = Invalid round ID!
-cmd-rmcdeletecommendations-invalid-id = Invalid commendation ID!
-cmd-rmcdeletecommendations-invalid-type = Invalid type '{ $type }'!
-cmd-rmcdeletecommendations-invalid-player-mode = Invalid player mode! Must be 'giver' or 'receiver'.
-cmd-rmcdeletecommendations-player-not-found = Player '{ $player }' not found.
-cmd-rmcdeletecommendations-no-results = No commendations found.
-cmd-rmcdeletecommendations-id-header = Deleted commendation { $id }:
-cmd-rmcdeletecommendations-round-header = Deleted commendations for Round { $round } ({ $count } total):
-cmd-rmcdeletecommendations-format = id [{ $id }] { $type }: { $name } - { $giverUserName } ({ $giver }) → { $receiverUserName } ({ $receiver }) Round { $round }: { $text }
-cmd-rmcdeletecommendations-admin-announcement = { $admin } deleted commendations with ID: { $ids }
-cmd-rmcdeletecommendations-admin-announcement-round = { $admin } deleted commendations for Round { $round } with ID: { $ids }
-cmd-rmcdeletecommendations-hint-mode = Mode (id or round)
-cmd-rmcdeletecommendations-hint-mode-id = Delete a commendation by id
-cmd-rmcdeletecommendations-hint-mode-round = Delete commendations by round
-cmd-rmcdeletecommendations-hint-round-id = Round ID
-cmd-rmcdeletecommendations-hint-commendation-id = Commendation ID
-cmd-rmcdeletecommendations-hint-type = Commendation type
-cmd-rmcdeletecommendations-hint-player-mode = Player mode (giver or receiver)
-cmd-rmcdeletecommendations-hint-player-giver = Commendations given by player
-cmd-rmcdeletecommendations-hint-player-receiver = Commendations received by player
-cmd-rmcdeletecommendations-hint-player = Player username or UserId
+      rmcgivecommendation "USCM High Command" PlayerName "John Doe" medal 1 "For exceptional bravery"
+      rmcgivecommendation "The Queen Mother" XenoPlayer "XX-Alpha" jelly 2 "For defending the hive"
+      rmcgivecommendation "USCM High Command" PlayerName "John Doe" medal 1 "For exceptional bravery" 42
+
+# cmu edit end
+
+# Errors
+cmd-rmcgivecommendation-invalid-arguments = Incorrect number of arguments!
+cmd-rmcgivecommendation-invalid-type = Invalid type! Must be 'medal' or 'jelly'.
+cmd-rmcgivecommendation-invalid-award-type = Invalid '{ $type }' type! Must be 1-{ $max }.
+cmd-rmcgivecommendation-empty-citation = Citation cannot be empty!
+cmd-rmcgivecommendation-player-not-found = Player '{ $player }' not found.
+# Success
+cmd-rmcgivecommendation-success = { $award } awarded to { $player }!
+cmd-rmcgivecommendation-admin-announcement = { $admin } awarded { $type } "{ $award }" to { $receiver } (character: { $character }) for Round { $round }
+# Completion hints
+cmd-rmcgivecommendation-hint-giver = Giver IC name (be careful when entering the IC name)
+cmd-rmcgivecommendation-hint-giver-highcommand = Standard giver for marine medals
+cmd-rmcgivecommendation-hint-giver-queen-mother = Standard giver for xeno jellies
+cmd-rmcgivecommendation-hint-receiver = Receiver username or UserId
+cmd-rmcgivecommendation-hint-receiver-name = Receiver character name (be careful when entering the IC name)
+cmd-rmcgivecommendation-hint-type = Type (medal or jelly)
+cmd-rmcgivecommendation-hint-type-medal = Award a medal to a marine
+cmd-rmcgivecommendation-hint-type-jelly = Award a royal jelly to a xeno
+cmd-rmcgivecommendation-hint-medal-type = Medal type (1-{ $count })
+cmd-rmcgivecommendation-hint-jelly-type = Jelly type (1-{ $count })
+cmd-rmcgivecommendation-hint-invalid-type = Type must be 'medal' or 'jelly'
+cmd-rmcgivecommendation-hint-citation = Citation text (be careful when entering the IC reason)
+cmd-rmcgivecommendation-hint-round = Round ID (optional)
+cmd-rmcgivecommendation-hint-round-current = Current round
