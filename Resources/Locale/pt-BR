@@ -1,4 +1,6 @@
-rmc-command-marineannounce-description = Send an in-game announcement.
-rmc-command-marineannounce-help = <rmcannounce> <sender> <message> or <rmcannounce> <message> to send announcement as High Command.
-rmc-command-aresannounce-description = Send an in-game announcement as the ARES core. Beware, this will work even if the ARES core is destroyed! Please make sure it isn't before you use this.
-rmc-command-aresannounce-help = <aresannounce> <message> to send an announcement as ARES. Beware, this will work even if the ARES core is destroyed! Please make sure it isn't before you use this.
+cmd-fixpower-desc = Force the RMCPowerSystem to recalculate all power related entities.
+cmd-fixpower-help = Usage: fixpower
+cmd-nukemap-desc = Kills and destroys everything on a map!
+cmd-nukemap-help = nukemap <mapID>
+cmd-orbitaldrop-desc = Puts an entity in a drop pod and supply drops it to the given coordinates.
+cmd-orbitaldrop-help = orbitaldrop <entity> <x> <y> <mapId> [dropDelay=5] [dropDuration=3] [timeToOpen=2] [scatter=0] [useParachute=true]
