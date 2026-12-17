@@ -1,10 +1,14 @@
-﻿rmc-keycard-device = Keycard Authentication Device
-rmc-keycard-device-description =
-    This device is used to trigger some
-    high security events.
-    It requires the simultaneous swipe
-    of two high-level ID cards.
-# CMU14: alert level stepping UI
-rmc-keycard-device-current = Current alert level: { $level }.
-rmc-keycard-device-cooldown = The device is still recharging. Try again in { $seconds } seconds.
-rmc-keycard-device-already = The alert level is already { $level }.
+seeds-plump-name = plump helmet
+seeds-plump-display-name = plump helmet mushrooms
+seeds-peanut-name = peanut
+seeds-peanut-display-name = peanut vines
+seeds-sunflower-name = sunflower
+seeds-sunflower-display-name = sunflowers
+seeds-whitebeet-name = white beet
+seeds-whitebeet-display-name = white beets
+seeds-grass-name = grass
+seeds-grass-display-name = grass
+seeds-rmc-grape-name = grape
+seeds-rmc-grape-display-name = grape vines
+seeds-mango-name = mango
+seeds-mango-display-name = mango trees
