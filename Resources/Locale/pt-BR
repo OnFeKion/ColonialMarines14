@@ -1,37 +1,10 @@
-rmc-requisitions-category-air-defense = Air Defense
-rmc-requisitions-category-engineering = Engineering
-rmc-requisitions-category-materials = Materials
-rmc-requisitions-category-explosives = Explosives
-rmc-requisitions-category-food-and-drinks = Food and Drinks
-rmc-requisitions-category-gear = Gear
-rmc-requisitions-category-pouches = Pouches
-rmc-requisitions-category-medical = Medical
-rmc-requisitions-category-mortar = Mortar
-rmc-requisitions-category-supplies = Supplies
-rmc-requisitions-category-vehicle-ammo = Vehicle Ammo
-rmc-requisitions-category-vehicle-armaments-m = Vehicle Armaments M
-rmc-requisitions-category-vehicle-armaments-a = Vehicle Armaments A
-rmc-requisitions-category-vehicle-main = Vehicle Main Modules
-rmc-requisitions-category-vehicle-aux = Vehicle Aux Modules
-rmc-requisitions-category-vehicle-avionics = Avionics Parts
-rmc-requisitions-category-weapons = Weapons
-rmc-requisitions-category-ammo = Ammo
-rmc-requisitions-category-ammunition = Ammunition
-rmc-requisitions-category-anti-armor = Anti-Armor
-rmc-requisitions-category-specialist-ammo = Specialist Ammo
-rmc-requisitions-category-ap-ammo = AP Ammo
-rmc-requisitions-category-dropship-parts = Dropship Parts
-rmc-requisitions-category-dropship-munitions = Dropship Munitions
-rmc-requisitions-category-furniture = Furniture
-rmc-requisitions-category-machines-and-vendors = Machines and Vendors (Wrench Required)
-rmc-requisitions-category-research = Research
-rmc-requisitions-category-refinery = Refinery
-rmc-requisitions-category-botany = Botany
-rmc-requisitions-category-atmospherics = Atmospherics
-rmc-requisitions-category-food = Food
-rmc-requisitions-category-civilian-goods = Civilian Goods
-rmc-requisitions-category-corporate-equipment = Corporate Equipment
-rmc-requisitions-category-weysec-ammo = WEYSEC Ammo
-rmc-requisitions-category-weysec-gear = WEYSEC Gear
-rmc-requisitions-category-weysec-weapons = WEYSEC Weapons
-rmc-requisitions-category-weyland-yutani-research = Weyland-Yutani Research
+rmc-id-lockable-storage-lock = You lock { $storage } to your ID.
+rmc-id-lockable-storage-unlock = You unlock { $storage }.
+rmc-id-lockable-storage-access-denied = The ID lock rejects your ID.
+rmc-id-lockable-storage-id-invalid = This ID doesn't have a registered name.
+rmc-id-lockable-storage-open-denied = { $storage } is locked by { $owner }'s ID! You decide to leave it alone.
+rmc-id-lockable-storage-owner-unknown = an unknown owner
+rmc-id-lockable-storage-examine = [color=lightblue]This storage has an ID lock. Swipe an ID to lock or unlock it.[/color]
+rmc-id-lockable-storage-examine-override = [color=lightblue]Authorized override access can unlock this lock.[/color]
+rmc-id-lockable-storage-examine-locked = [color=red]It is currently locked to { $owner }.[/color]
+rmc-id-lockable-storage-examine-unlocked = [color=chartreuse]It is currently unlocked.[/color]
