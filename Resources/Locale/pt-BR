@@ -1,10 +1,32 @@
-rmc-id-lockable-storage-lock = You lock { $storage } to your ID.
-rmc-id-lockable-storage-unlock = You unlock { $storage }.
-rmc-id-lockable-storage-access-denied = The ID lock rejects your ID.
-rmc-id-lockable-storage-id-invalid = This ID doesn't have a registered name.
-rmc-id-lockable-storage-open-denied = { $storage } is locked by { $owner }'s ID! You decide to leave it alone.
-rmc-id-lockable-storage-owner-unknown = an unknown owner
-rmc-id-lockable-storage-examine = [color=lightblue]This storage has an ID lock. Swipe an ID to lock or unlock it.[/color]
-rmc-id-lockable-storage-examine-override = [color=lightblue]Authorized override access can unlock this lock.[/color]
-rmc-id-lockable-storage-examine-locked = [color=red]It is currently locked to { $owner }.[/color]
-rmc-id-lockable-storage-examine-unlocked = [color=chartreuse]It is currently unlocked.[/color]
+﻿rmc-sentry-need-open-area = You need a clear, open area to build a {$sentry}, something is blocking the way in front of you!
+rmc-sentry-on = { CAPITALIZE(THE($sentry)) } hums to life and emits several beeps.
+rmc-sentry-off = { CAPITALIZE(THE($sentry)) } powers down and goes silent.
+rmc-sentry-magazine-invalid = { CAPITALIZE(THE($item)) } isn't a valid sentry magazine!
+rmc-sentry-magazine-swap-not-empty = You can't swap the magazine until it's empty.
+rmc-sentry-magazine-swap-start-user = You begin swapping a new { $magazine } into { THE($sentry) }.
+rmc-sentry-magazine-swap-start-others = { $user } begins swapping a new { $magazine } into { THE($sentry) }.
+rmc-sentry-magazine-swap-finish-user = You swap a new { $magazine } into { THE($sentry) }.
+rmc-sentry-magazine-swap-finish-others = { $user } swaps a new { $magazine } into { THE($sentry) }.
+rmc-sentry-limited-rotation = [color=red]It can only turn a maximum of { $degrees } degrees when firing.[/color]
+rmc-sentry-disassembled-with-multitool = It can be disassembled with a [color=cyan]multitool[/color].
+rmc-sentry-rotate-with-screwdriver = It can be rotated with a [color=cyan]screwdriver[/color].
+rmc-sentry-too-close = This is too close to { INDEFINITE($defense) } { $defense }!
+rmc-sentry-active-norot = { CAPITALIZE(THE($sentry)) } is currently active. The motors will prevent you from rotating it safely.
+rmc-sentry-item-norot = You can't rotate it like this!
+rmc-sentry-magazine-does-not-fit = { CAPITALIZE(THE($magazine)) } doesn't fit into { THE($sentry) }!
+# cmu edit start: sentries are disassembled with a wrench
+rmc-sentry-upgrade-not-item = You need to disassemble { THE($sentry) } with a wrench before upgrading it!
+# cmu edit end
+rmc-sentry-upgrade-not-holding = You need to be holding an upgrade kit in your active hand to upgrade { THE($sentry) }!
+rmc-sentry-upgrade-not-upgradeable = You can't upgrade { THE($sentry) }!
+rmc-sentry-spikes-self = The sentry's steel tusks cut into you!
+rmc-sentry-spikes-others = The sentry's steel tusks cut into { $target }!
+rmc-sentry-rotate-self = You rotate { THE($sentry) }.
+rmc-sentry-rotate-others = { $user } rotates { THE($sentry) }.
+rmc-sentry-disassemble-start-self = You begin disassembling { THE($sentry) }.
+rmc-sentry-disassemble-start-others = { $user } begins disassembling { THE($sentry) }.
+rmc-sentry-disassemble-finish-self = You disassemble { THE($sentry) }.
+rmc-sentry-disassemble-finish-others = { $user } disassembles { THE($sentry) }.
+rmc-sentry-unanchor-is-on = { CAPITALIZE(THE($sentry)) } is currently active. The motors will prevent you from unanchoring it safely.
+rmc-sentry-not-emergency = { CAPITALIZE(THE($deployer)) } can only be activated in emergencies.
+rmc-sentry-deploy = You deploy { THE($spawned) }
