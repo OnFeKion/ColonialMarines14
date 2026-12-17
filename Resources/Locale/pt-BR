@@ -1,4 +1,5 @@
-﻿cmd-dumpreagentguidetext-desc = Dumps the guidebook text for a reagent to the console.
-cmd-dumpreagentguidetext-help = Usage: dumpreagentguidetext <reagentPrototype>
-cmd-dumpreagentguidetext-nothing-to-dump = Nothing to dump.
-cmd-dumpreagentguidetext-skipped = [skipped effect of type { $effect }]
+﻿# CMU14
+cmd-endround-desc = Ends the round and moves the server to PostRound. Requires the confirm argument to run.
+cmd-endround-help = Usage: endround confirm
+# CMU14
+cmu-cmd-endround-needs-confirm = This command ends the round for everyone. Run endround confirm to proceed.
