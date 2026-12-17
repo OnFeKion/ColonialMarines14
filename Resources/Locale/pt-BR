@@ -1,6 +1,20 @@
-﻿changeling-stasis-active-name = [color=red]Exit Stasis[/color]
-changeling-stasis-active-desc = Exit the stasis, healing all damage to your body.
-changeling-stasis-enter = We enter stasis, gathering energy to rise once more.
-changeling-stasis-exit = We rise from the dead, healing all injuries.
-changeling-stasis-exit-others = { CAPITALIZE(THE($user)) } rises from the dead, their wounds healed.
-suicide-regen-action-popup = This action will kill you until you regenerate. Use it again to confirm.
+### ChangelogWindow.xaml.cs
+
+changelog-window-title = Changelog
+changelog-author-changed = [color=#EEE]{ $author }[/color] changed:
+changelog-today = Today
+changelog-yesterday = Yesterday
+changelog-new-changes = new changes
+changelog-version-unknown = Unknown Version
+changelog-version-tag = { $fork }/{ $version }
+changelog-button = Changelog
+changelog-button-new-entries = Changelog (new!)
+# cmu edit start
+changelog-tab-title-CMU = Colonial Marines 14
+# cmu edit end
+changelog-tab-title-Changelog = Changelog
+changelog-tab-title-Admin = Admin
+changelog-tab-title-Maps = Maps
+changelog-tab-title-Rules = Rules
+cmd-changelog-desc = Opens the changelog.
+cmd-changelog-help = Usage: changelog
