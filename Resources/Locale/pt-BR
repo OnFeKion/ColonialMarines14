@@ -1,21 +1,27 @@
-cm-xeno-nest-securing-self = We secrete a thick, vile resin, securing { $target } into the alien nest!
-cm-xeno-nest-securing-target = { $user } secretes a thick, vile resin, securing you into the alien nest!
-cm-xeno-nest-securing-observer = { $user } secretes a thick, vile resin, securing { $target } into the alien nest!
-cm-xeno-nest-pin-self = We pin { $target } into the alien nest, preparing the securing resin.
-cm-xeno-nest-pin-target = { $user } pins you into the alien nest, preparing the securing resin.
-cm-xeno-nest-pin-observer = { $user } pins { $target } into the alien nest, preparing the securing resin.
-cm-xeno-nest-failed = { $target } can't be put into a nest!
-cm-xeno-nest-failed-target-resisting = { $target } is resisting, ground them!
-cm-xeno-nest-failed-cant-there = We can't create a nest there!
-cm-xeno-nest-failed-cant-already-there = There is already someone nested there!
-rmc-xeno-nest-failed-dead = This host is dead.
-rmc-xeno-nest-unnest-verb = Release host
-rmc-xeno-nest-unnest-start = We begin working { $target } free from the nest...
-cm-xeno-nest-break-out-start-self = You start struggling to free yourself from the resin nest...
-cm-xeno-nest-break-out-start-others = { $user } starts struggling against the resin nest!
-cm-xeno-nest-break-out-struggle-others = { $user } thrashes against the resin, trying to break free!
-cm-xeno-nest-break-out-success-self = You break free of the nest!
-cm-xeno-nest-break-out-success-others = { $user } breaks free of the nest!
-cm-xeno-nest-resecure-self = We reinforce the resin around { $target }, cutting their struggle short.
-cm-xeno-nest-resecure-target = { $user } reinforces the resin around you, cutting your struggle short!
-cm-xeno-nest-resecure-observer = { $user } reinforces the resin around { $target }.
+rmc-xeno-failed-cant-infect = We can't infect { THE($target) }!
+rmc-xeno-failed-cant-reach = We can't reach { $target }, they need to be lying down!
+rmc-xeno-failed-target-dead = We can't infect the dead!
+# cmu edit start: lore names
+rmc-xeno-infect-success = The tiny xenomorph smashes against { $target }'s { $clothing } and rips it off!
+rmc-xeno-infect-fail = The tiny xenomorph smashes against { $target }'s { $clothing }!
+# cmu edit end
+rmc-xeno-failed-parasite-dead = We can't infect with a dead child!
+rmc-xeno-cant-throw = We can't throw { THE($target) }!
+rmc-xeno-parasite-dead = { CAPITALIZE(SUBJECT($parasite)) } { CONJUGATE-BE($parasite) } not moving.
+rmc-xeno-parasite-announce-infect = We sense that a { $xeno } has infected a host at { $location }!
+rmc-xeno-parasite-player-pickup = { CAPITALIZE($parasite) } can handle { REFLEXIVE($parasite) }!
+rmc-xeno-parasite-nonplayer-pull = Pulling the { $parasite } might hurt { OBJECT($parasite) }!
+rmc-xeno-parasite-ai-active = { CAPITALIZE(SUBJECT($parasite)) } seems to be active.
+rmc-xeno-parasite-ai-idle = { CAPITALIZE(SUBJECT($parasite)) } { CONJUGATE-BE($parasite) } resting.
+rmc-xeno-parasite-ai-dying = [color=red]{ CAPITALIZE(SUBJECT($parasite)) } needs to return to safety![/color]
+rmc-xeno-parasite-ai-eaten = The { CAPITALIZE($parasite) } is furiously cannibalized by the other nearby children!
+rmc-xeno-parasite-ghost-carrier-none = { THE($xeno) } has no sheltered children!
+rmc-xeno-parasite-ghost-carrier-reserved = { THE($xeno) } has reserved the remaining children for { REFLEXIVE($xeno) }.
+rmc-xeno-parasite-ghost-carrier-dead = { THE($xeno) } is dead and all { POSS-ADJ($xeno) } children died with { OBJECT($xeno) }.
+rmc-xeno-parasite-carrier-death = The chittering mass of tiny aliens try to escape { THE($xeno) }!
+rmc-xeno-parasite-larva-claim-title = Become the larva?
+rmc-xeno-parasite-larva-claim-message = Do you want to become the larva if this host spawns one?
+rmc-xeno-parasite-larva-claim-yes = Yes
+rmc-xeno-parasite-larva-claim-no = No
+# CMU14
+rmc-xeno-infect-attached-self = We latch onto { THE($target) }'s face!
