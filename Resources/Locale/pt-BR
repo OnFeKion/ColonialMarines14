@@ -1,7 +1,8 @@
-rmc-shake-awake-user = You shake { $target } trying to wake { OBJECT($target) } up!
-rmc-shake-awake-target = { $user } shakes you trying to wake you up!
-rmc-shake-awake-others = { $user } shakes { $target } trying to wake { OBJECT($target) } up!
-rmc-shake-awake-stamina = { $target } looks tired. Maybe you should let { OBJECT($target) } rest a bit longer.
-rmc-alerts-stamina-desc = Slows you if low, and knocks you unconscious you if it hits 0.
-rmc-alerts-unconscious-name = Unconscious
-rmc-alerts-unconscious-desc = Prevents you from moving, acting, seeing, speaking, and hearing.
+﻿rmc-skills-cant-use = You don't know how to use {THE($item)}...
+rmc-skills-no-training = You don't have the training to use { THE($target) }
+rmc-skills-cant-operate = You don't seem to know how to operate { THE($target) }
+rmc-skills-hud-toggle = You have no idea what any of the data means and power it off before it makes you nauseated.
+rmc-skills = Skills
+rmc-skills-examine = Examine { POSS-ADJ($target) } skills
+rmc-skills-examine-none = { CAPITALIZE(SUBJECT($target)) } has no skills.
+rmc-skills-examine-skill = - [color=yellow]{ $name }[/color] [color=lightblue]{ $level }[/color]
