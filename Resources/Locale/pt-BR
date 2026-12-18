@@ -1,3 +1,9 @@
-handheld-gps-coordinates-title =
-    Coords:
-    { $coordinates}
+game-hud-open-escape-menu-button-tooltip = Abrir menu de fuga.
+game-hud-open-guide-menu-button-tooltip = Abrir ementa de guias.
+game-hud-open-character-menu-button-tooltip = Abrir menu de personagens.
+game-hud-open-emotes-menu-button-tooltip = Abrir menu de gestos.
+game-hud-open-inventory-menu-button-tooltip = Abrir menu de inventário.
+game-hud-open-crafting-menu-button-tooltip = Abrir menu de criação.
+game-hud-open-actions-menu-button-tooltip = Abrir menu de ações.
+game-hud-open-admin-menu-button-tooltip = Abrir menu de administrador.
+game-hud-open-sandbox-menu-button-tooltip = Abrir menu sandbox.
