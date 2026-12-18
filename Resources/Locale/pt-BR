@@ -1,19 +1,25 @@
-rmc-alert-level-blue-elevated = Attention: Security level elevated to BLUE - potentially hostile activity on board.
-rmc-alert-level-blue-lowered = Attention: Security level lowered to BLUE - potentially hostile activity on board.
-rmc-alert-level-green = Attention: Security level lowered to GREEN - all clear.
-rmc-alert-level-red-elevated = Attention: Security level elevated to RED - there is an immediate threat to the ship.
-rmc-alert-level-red-lowered = Attention: Security level lowered to RED - there is an immediate threat to the ship.
-rmc-alert-red-alert = Red alert
-rmc-alert-level = Alert Level
-rmc-alert-level-which = What alert would you like to set it as?
-rmc-alert-green = Verde
-rmc-alert-blue = Azul
-rmc-alert-red = Vermelho
-# CMU14 Begin: darkened ship posture between red and delta
-rmc-alert-delta = Delta
-rmc-alert-yellow = Amarelo
-rmc-alert-black = Preto
-rmc-alert-level-black-elevated = Attention: Security level elevated to BLACK - the ship is darkened for silent running, all hands move with lights.
-rmc-alert-level-black-lowered = Attention: Security level lowered to BLACK - the ship remains darkened, all hands move with lights.
-# CMU14 End
-rmc-alert-change-level = Change alert level
+﻿rmc-chat-bans-banned = You can't send a message on that channel!
+rmc-chat-bans-add-title = Add chat ban
+rmc-chat-bans-player = Player:
+rmc-chat-bans-type = Tipo:
+rmc-chat-bans-duration = Duração:
+rmc-chat-bans-reason = Motivo:
+rmc-chat-bans-reason-placeholder = Escreva o motivo...
+rmc-chat-bans-submit = Adicionar
+rmc-chat-bans-no-player-found = [color=red]No player found with id or username { $target }[/color]
+rmc-chat-bans-no-type-specified = [color=red]Set a chat type to ban for![/color]
+rmc-chat-bans-added-admin-alert = { $admin } banned { $target } from using { $type } chat until { $date }. Reason: { $reason }
+rmc-chat-bans-dead = Morto
+rmc-chat-bans-looc = LOOC
+rmc-chat-bans-ooc = OOC
+rmc-chat-bans-unban = Desbanir
+rmc-chat-bans-list = Chat Ban List
+rmc-chat-bans-list-type = Tipo
+rmc-chat-bans-list-banned-at = Banned At
+rmc-chat-bans-list-expires-at = Expires At
+rmc-chat-bans-list-reason = Reason
+rmc-chat-bans-list-permanent = Permanente
+cmd-rmcadminchatban-desc = Opens the admin chat ban window
+cmd-rmcadminchatban-help = Usage: rmcadminchatban
+cmd-rmcadminchatbanlist-desc = Opens the admin chat ban list window
+cmd-rmcadminchatbanlist-help = Usage: rmcadminchatbanlist
