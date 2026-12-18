@@ -1,39 +1,27 @@
-lobby-state-paused = Paused
-lobby-state-soon = Round starting soon
-lobby-state-right-now-question = Right Now?
-lobby-state-right-now-confirmation = Right Now
-lobby-state-round-start-countdown-text = Round starts In: { $timeLeft }
-lobby-state-ready-button-join-state = Join Colonists
-lobby-state-ready-button-ready-up-state = Ready Up
-lobby-state-player-status-not-ready = Not Ready
-lobby-state-player-status-ready = Ready
-lobby-state-player-status-observer = Observer
-lobby-state-player-status-round-not-started = The round hasn't started yet
-# Compact forms for the lobby round-info table, where the ROUND TIME heading already provides
-# the context that the longer strings above spell out.
-lobby-state-round-time-short = { $hours }h { $minutes }m
-lobby-state-round-not-started-short = Not started
-lobby-state-player-status-round-time =
-    The round time is: { $hours } { $hours ->
-        [1] hour
-       *[other] hours
-    } and { $minutes } { $minutes ->
-        [1] minute
-       *[other] minutes
-    }
-lobby-state-song-text = Playing: [color=white]{ $songTitle }[/color] by [color=white]{ $songArtist }[/color]
-lobby-state-song-no-song-text = No lobby song playing.
-lobby-state-song-unknown-title = [color=dimgray]Unknown title[/color]
-lobby-state-song-unknown-artist = [color=dimgray]Unknown artist[/color]
-lobby-state-background-text = Menu art: [color=white]{ $backgroundTitle }[/color] by [color=white]{ $backgroundArtist }[/color]
-lobby-state-background-no-background-text = No menu art loaded.
-lobby-state-background-unknown-title = [color=dimgray]Unknown title[/color]
-lobby-state-background-unknown-artist = [color=dimgray]Unknown artist[/color]
-lobby-state-playtime-comment-normal =
-    You've spent { $hours } { $hours ->
-        [1] hour
-       *[other] hours
-    } ingame today. Remember to take breaks!
-lobby-state-playtime-comment-concerning = You've played for { $hours } hours today. Please take a break.
-lobby-state-playtime-comment-grasstouchless = { $hours } hours. Consider logging off to attend to your needs.
-lobby-state-playtime-comment-selfdestructive = { $hours } hours. Really?
+lobby-character-preview-panel-header = Character
+lobby-character-preview-panel-character-setup-button = Customize
+lobby-character-preview-panel-unloaded-preferences-label = Your character preferences have not yet loaded, please stand by.
+lobby-character-preview-prev-char-tooltip = Previous character
+lobby-character-preview-next-char-tooltip = Next character
+lobby-character-preview-ignore-allegiance = Ignore Allegiance
+lobby-character-preview-ignore-allegiance-tooltip = When enabled, spawns your currently selected character regardless of allegiance matching.
+# The toggle states below spell out on/off in the label itself rather than relying on the button's
+# colour alone - color-only state indicators are hard to read at a glance and unreliable for anyone
+# with a colour vision deficiency. The On state additionally carries hazard striping, so the enabled
+# state is marked by shape as well as by word and fill: this toggle overrides allegiance matching and
+# is the one setting here that changes who you can spawn as, so it should be obvious at a glance that
+# it is armed. Plain slashes rather than an icon glyph - the OSD font has no icon coverage and a
+# missing glyph renders as a blank box.
+lobby-character-preview-ignore-allegiance-off = Ignore Allegiance: Off
+lobby-character-preview-ignore-allegiance-on = /// Ignore Allegiance: On ///
+# Two-line character summary shown beside the preview sprite. The pronoun and its verb have to stay
+# inside one selector ("He is" vs "They are"), so the colour wraps the whole phrase.
+# Both hues sit well under the terminal text's own brightness so they read as secondary rather than
+# as two alarm colours on a green screen: saturation 0.22, luminance 0.62. See docs/cmu/09-theming.md.
+lobby-character-summary-name = This is [color=#FFFFFF]{ $name }[/color]
+lobby-character-summary-age = [color=#88A3AF]{ $gender ->
+        [male] He is
+        [female] She is
+        [epicene] They are
+       *[other] It is
+    }[/color] [color=#BF9595]{ $age }[/color] years old
