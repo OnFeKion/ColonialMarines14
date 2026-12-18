@@ -1,2 +1,2 @@
-emag-success = The device zaps something in { THE($target) }.
-emag-no-charges = No charges left!
+chat-system-emote-cancelled-generic = You can't { $emote } right now!
+chat-system-emote-cancelled-blocked = You can't { $emote } because of { THE($blocker) }!
