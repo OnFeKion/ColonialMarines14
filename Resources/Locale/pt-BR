@@ -1,9 +1,14 @@
-# rmaction
-cmd-rmaction-desc = Removes an action from an entity.
-cmd-rmaction-help = rmaction <EntityUid> <ActionUid>
-cmd-rmaction-invalid-args = Expected exactly 2 arguments.
-cmd-rmaction-actions-not-found = Target entity cannot use actions.
-cmd-rmaction-not-an-action = Target entity is not an action.
-cmd-rmaction-player-completion = <EntityUid>
-cmd-rmaction-action-completion = <ActionUid>
-cmd-rmaction-action-info = { $action }
+## Action menu stuff (left panel, with hotbars etc)
+
+ui-actionmenu-title = Actions
+ui-actionmenu-filter-label = Filters: { $selectedLabels }
+ui-actionmenu-filter-button = Filter
+ui-actionmenu-search-bar-placeholder-text = Search
+ui-actionmenu-clear-button = Clear
+ui-actionsui-function-lock-action-slots = (Un)lock dragging and clearing action slots
+ui-actionsui-function-open-abilities-menu = Open action menu
+ui-actionmenu-enabled = Enabled
+ui-actionmenu-item = Item
+ui-actionmenu-innate = Innate
+ui-actionmenu-instant = Instant
+ui-actionmenu-targeted = Targeted
