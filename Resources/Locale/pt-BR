@@ -1,2 +1,4 @@
-fingerprint-reader-fail = Your fingerprint does not match!
-fingerprint-reader-fail-gloves = The fingerprint reader cannot read through your { $blocker }!
+fire-extinguisher-component-after-interact-refilled-message = { $owner } is now refilled
+fire-extinguisher-component-safety-on-message = Its safety is on!
+fire-extinguisher-component-verb-remove = Remove safety
+fire-extinguisher-component-verb-engage = Engage safety
