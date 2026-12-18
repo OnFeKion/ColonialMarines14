@@ -1,24 +1,54 @@
-emplacement-mount-weapon-unsecured-examine = Use a [color={ $color }]screwdriver[/color] to secure the weapon to the mount, or use a [color={ $color }]crowbar[/color] to remove it.
-emplacement-mount-unanchored-examine = Use a [color={ $color }]screwdriver[/color] to anchor the mount to the floor.
-emplacement-mount-anchored-examine = Attach a [color={ $color }]mountable weapon[/color] to the mount.
-emplacement-mount-weapon-secured-examine = Use a [color={ $color }]screwdriver[/color] to unanchor the weapon for transport.
-emplacement-mount-too-close = This is too close to the nearby { $mount }.
-emplacement-mount-deploy-broken = You can't set up the { $mount }, it's completely broken!
-emplacement-mount-deploy-vehicle = You can't set this up inside a vehicle!
-emplacement-mounted-weapon-overheated = The { $weapon } is damaged by overheating!
-emplacement-mount-broken-examine = [color=red]The gun can't be used in it's current broken state, use a [/color] [color=cyan]welder[/color][color=red] to start repairing it.[/color]
-emplacement-mount-need-hands-free = You need both hands free to grab the handles!
-mountable-weapon-no-free-hands = You need both hands free to operate the weapon.
-# cmu edit start: the ML66D is the M56D
-emplacement-mount-RMCSmartGunMounted-name = M56D mount
-emplacement-mount-RMCSmartGunMounted-description = A foldable mount for the M56D, provides stability to the M56D.
-emplacement-mount-RMCSmartGunMounted-description-mounted = A deployable, heavy machine gun. It fires specialized tungsten rounds for increased armor penetration.
-emplacement-mount-RMCSmartGunMountedLoaded-name = M56D mount
-emplacement-mount-RMCSmartGunMountedLoaded-description = A foldable mount for the M56D, provides stability to the M56D.
-# cmu edit end
-emplacement-mount-RMCSmartGunMountedLoaded-description-mounted = A deployable, heavy machine gun. It fires specialized tungsten rounds for increased armor penetration.
-emplacement-mount-RMCMachineGunM2C-description = The disassembled M2C HMG, with its telescopic tripods folded up and unable to fire.
-emplacement-mount-RMCMachineGunM2C-description-mounted = A deployable, heavy machine gun. The M2C 'Chimp' HB is a modified M2 HB reconfigured to fire 10x28 Caseless Tungsten rounds for USCM use. It is capable of recoilless fire and fast-rotating. However it has a debilitating overheating issue due to the poor quality of metals used in the parts, forcing it to be used in decisive, crushing engagements as a squad support weapon.
-emplacement-mount-AU14AGLMK86-description = The disassembled Mk86 automatic grenade launcher, with its telescopic tripods folded up and unable to fire.
-emplacement-mount-AU14AGLMK86-description-mounted = A deployable, automatic grenade launcher. The Mk86 'Chew' is based on the original designs of the MK19, improved over the past one hundred years to use airburst grenades.
-emplacement-mount-undeploy = Undeploy
+gun-selected-mode-examine = Current selected fire mode is [color={ $color }]{ $mode }[/color].
+gun-fire-rate-examine = Fire rate is [color={ $color }]{ $fireRate }[/color] per second.
+gun-selector-verb = Change to { $mode }
+gun-selected-mode = Selected { $mode }
+gun-disabled = You can't use guns!
+gun-set-fire-mode-examine = Set to [color=yellow]{ $mode }[/color].
+gun-set-fire-mode-popup = Changed to { $mode }
+gun-magazine-whitelist-fail = That won't fit into the gun!
+gun-magazine-fired-empty = No ammo left!
+# SelectiveFire
+gun-SemiAuto = semi-auto
+gun-Burst = burst
+gun-FullAuto = full-auto
+# BallisticAmmoProvider
+gun-ballistic-cycle = Cycle
+gun-ballistic-cycled = Cycled
+gun-ballistic-cycled-empty = Cycled (empty)
+gun-ballistic-cycle-delayed = You begin unloading { CAPITALIZE(THE($entity)) }. Hold still...
+gun-ballistic-cycle-delayed-cancelled = You stop unloading { CAPITALIZE(THE($entity)) }.
+gun-ballistic-cycle-delayed-empty = { CAPITALIZE(THE($entity)) } is already unloaded.
+gun-ballistic-transfer-invalid = { CAPITALIZE(THE($ammoEntity)) } won't fit inside { THE($targetEntity) }!
+gun-ballistic-transfer-empty = { CAPITALIZE(THE($entity)) } is already empty!
+gun-ballistic-transfer-target-full = { CAPITALIZE(THE($entity)) } is already fully loaded!
+gun-ballistic-transfer-cancelled = Your reload was interrupted!
+gun-ballistic-transfer-primed = You can't load a primed { $ammoEntity }!
+# CMU14
+cmu-gun-ballistic-spent = You can't load a spent { $ammoEntity }!
+# CartridgeAmmo
+gun-cartridge-spent = It is [color=red]spent[/color].
+gun-cartridge-unspent = It is [color=lime]not spent[/color].
+# BatteryAmmoProvider
+gun-battery-examine = It has enough charge for [color={ $color }]{ $count }[/color] shots.
+# CartridgeAmmoProvider
+gun-chamber-bolt-ammo = Gun not bolted
+gun-chamber-bolt = The bolt is [color={ $color }]{ $bolt }[/color].
+gun-chamber-bolt-closed = Closed bolt
+gun-chamber-bolt-opened = Opened bolt
+gun-chamber-bolt-close = Close bolt
+gun-chamber-bolt-open = Open bolt
+gun-chamber-bolt-closed-state = open
+gun-chamber-bolt-open-state = closed
+gun-chamber-rack = Rack
+# MagazineAmmoProvider
+gun-magazine-examine = It has [color={ $color }]{ $count }[/color] shots remaining.
+# RevolverAmmoProvider
+gun-revolver-empty = Empty revolver
+gun-revolver-full = Revolver full
+gun-revolver-insert = Inserted
+gun-revolver-spin = Spin revolver
+gun-revolver-spun = Spun
+gun-speedloader-empty = Speedloader empty
+# GunSpreadModifier
+examine-gun-spread-modifier-reduction = The spread has been reduced by [color=yellow]{ $percentage }%[/color].
+examine-gun-spread-modifier-increase = The spread has been increased by [color=yellow]{ $percentage }%[/color].
