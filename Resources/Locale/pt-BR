@@ -1,4 +1,14 @@
-reagent-name-rmcspacedrugs = Space drugs
-reagent-desc-rmcspacedrugs = An illegal compound that causes hallucinations, visual artefacts and loss of balance.
-reagent-name-rmcpsilocybin = Psilocybin
-reagent-desc-rmcpsilocybin = Psilocybin is a naturally occurring psychedelic prodrug compound produced by more than 200 species of mushrooms, collectively known as psilocybin mushrooms or Magic Mushrooms.
+cm-refillable-solution-full = { CAPITALIZE(THE($target)) } is full!
+cm-refillable-solution-cannot-refill = { CAPITALIZE(THE($user)) } cannot refill the { $target }.
+cm-refillable-solution-whirring-noise = { CAPITALIZE(THE($user)) } makes a whirring noise as it refills your { $target }.
+rmc-bottle-closed = An airtight lid seals it completely.
+rmc-bottle-put-lid = Add lid
+rmc-bottle-remove-lid = Remove lid
+rmc-refillsolution-flush = Flush container
+rmc-refillsolution-flush-start = You hold down the emergency flush button. Wait { $time } seconds...
+rmc-reagent-pouch-no-canister = This { $target } has no container inside!
+rmc-reagent-pouch-unskilled = You don't know what's in it.
+rmc-reagent-pouch-examine-contains = This { $target } contains: { $reagents }
+rmc-reagent-pouch-examine-empty = This { $target } contains: No reagents
+rmc-smart-refill-not-enough = { CAPITALIZE(THE($tank)) } does not contain the required chemicals.
+rmc-refillable-solution-examine = [color=cyan]This can be refilled by clicking on a medical vendor with it![/color]
