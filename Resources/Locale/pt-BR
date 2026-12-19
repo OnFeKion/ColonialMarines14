@@ -1,56 +1,10 @@
-﻿cm-job-name-xeno-boiler = Boiler
-CMJobXenoBoiler = Boiler
-cm-job-name-xeno-burrower = Escavador
-CMJobXenoBurrower = Escavador
-cm-job-name-xeno-carrier = Portador
-CMJobXenoCarrier = Portador
-cm-job-name-xeno-crusher = Esmagador
-CMJobXenoCrusher = Esmagador
-cm-job-name-xeno-defender = Defensor
-CMJobXenoDefender = Defensor
-cm-job-name-xeno-drone = Drone
-CMJobXenoDrone = Drone
-cm-job-name-xeno-hivelord = Hivelord
-CMJobXenoHivelord = Hivelord
-cm-job-name-xeno-parasite = Parasite
-cm-job-name-xeno-parasite-xeno = Child
-CMJobXenoParasite = Parasite
-cm-job-name-xeno-larva = Larva
-CMJobXenoLarva = Larva
-cm-job-name-xeno-lesser-drone = Lesser Drone
-CMJobXenoLesserDrone = Lesser Drone
-cm-job-name-xeno-lurker = Espreitador
-CMJobXenoLurker = Espreitador
-cm-job-name-xeno-praetorian = Pretoriano
-CMJobXenoPraetorian = Pretoriano
-cm-job-name-xeno-queen = Rainha
-CMJobXenoQueen = Rainha
-cm-job-name-xeno-ravager = Devastador
-CMJobXenoRavager = Devastador
-cm-job-name-xeno-runner = Corredor
-CMJobXenoRunner = Corredor
-cm-job-name-xeno-sentinel = Sentinela
-CMJobXenoSentinel = Sentinela
-cm-job-name-xeno-spitter = Cuspidor
-CMJobXenoSpitter = Cuspidor
-cm-job-name-xeno-warrior = Guerreiro
-CMJobXenoWarrior = Guerreiro
-rmc-job-name-xeno-king = Rei
-RMCJobXenoKing = Rei
-# TODO RMC14
-department-CMXeno = Xenomorfo
-cm-department-Xeno-description = ""
-cm-job-name-selectable-xenonid = Xenomorfo
-CMXenoSelectableXeno = Xenomorfo
-cm-job-supervisors-queen = a Rainha
-role-timer-xeno-roles = Xenomorfo
-role-timer-xeno-drones = drone and drone evolutions
-role-timer-xeno-tier-three = castas tier três
-au-job-name-threat-leader = Threat Leader
-au-job-name-threat-member = Threat Member
-au-job-description-threat-leader = Generic leader slot for the selected round threat. Depending on the threat, this can spawn as a xeno queen, wendigo, ape, tribal leader, cultist queen, or biomorph mimic.
-au-job-description-threat-member = Generic member slot for the selected round threat. Only threats with grunt/member spawns use this; examples include larva, cultists, tribal warriors, and biomorphs.
-au-job-name-third-party-leader = Third Party Leader
-au-job-name-third-party-member = Third Party Member
-au-job-description-third-party-leader = Generic leader slot for the selected third party. The actual faction and role depend on the third party that spawns.
-au-job-description-third-party-member = Generic member slot for the selected third party. The actual faction and role depend on the third party that spawns.
+﻿rmc-keycard-device = Keycard Authentication Device
+rmc-keycard-device-description =
+    This device is used to trigger some
+    high security events.
+    It requires the simultaneous swipe
+    of two high-level ID cards.
+# CMU14: alert level stepping UI
+rmc-keycard-device-current = Current alert level: { $level }.
+rmc-keycard-device-cooldown = The device is still recharging. Try again in { $seconds } seconds.
+rmc-keycard-device-already = The alert level is already { $level }.
