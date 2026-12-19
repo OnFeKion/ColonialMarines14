@@ -1,2 +1,3 @@
-﻿rmc-admin-player-actions-spawn-here-as-job = Spawn here as job
-rmc-admin-player-actions-random-name = Randomize name
+command-description-assignimaginaryfriend = Gives a player the choice to become the imaginary friend of another player.
+assign-imaginary-friend-command-target-no-entity = The target session is not controlling an entity.
+assign-imaginary-friend-command-success = Offered { $friend } to become { $target }'s imaginary friend.
