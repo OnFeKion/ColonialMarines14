@@ -1,22 +1,70 @@
-﻿rmc-health-examinable-Humanoid-Brute-25 = [color=red]{ CAPITALIZE(SUBJECT($target)) } { CONJUGATE-HAVE($target) } minor contusions across { POSS-ADJ($target) } body.[/color]
-rmc-health-examinable-Humanoid-Brute-50 = [color=crimson]{ CAPITALIZE(SUBJECT($target)) } { CONJUGATE-HAVE($target) } major bruises all over { POSS-ADJ($target) } body![/color]
-rmc-health-examinable-Humanoid-Brute-75 = [color=crimson]{ CAPITALIZE(POSS-ADJ($target)) } body is completely covered in lesions![/color]
-rmc-health-examinable-Humanoid-Burn-25 = [color=yellow]{ CAPITALIZE(SUBJECT($target)) } { CONJUGATE-HAVE($target) } minor burns across { POSS-ADJ($target) } body.[/color]
-rmc-health-examinable-Humanoid-Burn-50 = [color=orange]{ CAPITALIZE(SUBJECT($target)) } { CONJUGATE-HAVE($target) } major burns across { POSS-ADJ($target) } body.[/color]
-rmc-health-examinable-Humanoid-Burn-75 = [color=orange]{ CAPITALIZE(SUBJECT($target)) } { CONJUGATE-HAVE($target) } severe third-degree burns across { POSS-ADJ($target) } body![/color]
-rmc-health-examinable-Humanoid-Airloss-25 = [color=lightblue]{ CAPITALIZE(POSS-ADJ($target)) } lips are turning blue.[/color]
-rmc-health-examinable-Humanoid-Airloss-75 = [color=lightblue]{ CAPITALIZE(POSS-ADJ($target)) } face is turning blue.[/color]
-rmc-health-examinable-Mechanical-Brute-25 = [color=yellow]{ CAPITALIZE(SUBJECT($target)) } { CONJUGATE-HAVE($target) } a few dents.[/color]
-rmc-health-examinable-Mechanical-Brute-50 = [color=orange]{ CAPITALIZE(SUBJECT($target)) } { CONJUGATE-BE($target) } a bit beat up.[/color]
-rmc-health-examinable-Mechanical-Brute-75 = [color=red]{ CAPITALIZE(SUBJECT($target)) } { CONJUGATE-BE($target) } very caved in![/color]
-rmc-health-examinable-Mechanical-Brute-100 = [color=crimson]{ CAPITALIZE(SUBJECT($target)) } { CONJUGATE-BE($target) } barely holding together![/color]
-rmc-health-examinable-Mechanical-Burn-25 = [color=yellow]{ CAPITALIZE(SUBJECT($target)) } { CONJUGATE-HAVE($target) } spots of corrosion.[/color]
-rmc-health-examinable-Mechanical-Burn-50 = [color=orange]{ CAPITALIZE(SUBJECT($target)) } { CONJUGATE-BE($target) } starting to corrode.[/color]
-rmc-health-examinable-Mechanical-Burn-75 = [color=red]{ CAPITALIZE(SUBJECT($target)) } { CONJUGATE-HAVE($target) } almost melted![/color]
-rmc-health-examinable-Mechanical-Burn-100 = [color=crimson]{ CAPITALIZE(SUBJECT($target)) } { CONJUGATE-BE($target) } barely recognizable![/color]
-rmc-health-examinable-Xeno-Brute-100 = [color=red]{ CAPITALIZE(SUBJECT($target)) } { CONJUGATE-HAVE($target) } minor contusions across { POSS-ADJ($target) } body.[/color]
-rmc-health-examinable-Xeno-Brute-200 = [color=crimson]{ CAPITALIZE(SUBJECT($target)) } { CONJUGATE-HAVE($target) } major bruises all over { POSS-ADJ($target) } body![/color]
-rmc-health-examinable-Xeno-Brute-300 = [color=crimson]{ CAPITALIZE(POSS-ADJ($target)) } body is completely covered in lesions![/color]
-rmc-health-examinable-Xeno-Burn-100 = [color=yellow]{ CAPITALIZE(SUBJECT($target)) } { CONJUGATE-HAVE($target) } minor burns across { POSS-ADJ($target) } body.[/color]
-rmc-health-examinable-Xeno-Burn-200 = [color=orange]{ CAPITALIZE(SUBJECT($target)) } { CONJUGATE-HAVE($target) } major burns across { POSS-ADJ($target) } body.[/color]
-rmc-health-examinable-Xeno-Burn-300 = [color=orange]{ CAPITALIZE(SUBJECT($target)) } { CONJUGATE-HAVE($target) } severe third-degree burns across { POSS-ADJ($target) } body![/color]
+﻿rmc-intel-suffix = {$baseName} ({$number})
+rmc-intel-unlocked = { $baseName } ({ $unlocked })
+rmc-intel-serial-name = { $baseName } #{ $serial }
+rmc-intel-serial-examine = The serial number is { $serial }.
+rmc-intel-announcement = TECH REPORT: { $points } points available.
+rmc-intel-announcement-gain = TECH REPORT: { $points } points available (+{ $change }).
+rmc-intel-reports = Reports
+rmc-intel-folders = Folders
+rmc-intel-manuals = Manuals
+rmc-intel-clue-paper-scrap = { $intel } in { $area }.
+rmc-intel-clue-progress-report = A { $intel } in { $area }.
+rmc-intel-clue-folder = A { $intel } in { $area }.
+rmc-intel-clue-technical-manual = { $intel } in { $area }.
+rmc-intel-clue-experimental-device = Retrieve { $intel } in { $area }.
+rmc-intel-survivor-pickup =
+    I have no use for the { $thing }.
+    I should focus on getting help first.
+rmc-intel-survivor-read =
+    I have no need to read the { $thing }.
+    I should focus on getting help first.
+rmc-intel-survivor-xeno-pull =
+    Trying to take the { $thing } with me will only slow me down.
+    I should focus on getting help first.
+rmc-intel-survivor-corpse-pull =
+    I can't save { $thing }, they'll only slow me down.
+    I should focus on getting help first.
+
+## Intel Objectives Window
+
+rmc-ui-intel-title = Marine Tech Tree Objectives
+rmc-ui-intel-header = [bold]Marine Tech Tree Objectives[/bold]
+rmc-ui-intel-tech-points = [bold]Tech Points[/bold]
+rmc-ui-intel-tier = [bold]Tier[/bold]
+rmc-ui-intel-objectives = [bold]Objectives[/bold]
+rmc-ui-intel-documents = [color=#5B88B0]Documents:[/color]
+rmc-ui-intel-upload-data = [color=#5B88B0]Upload data:[/color]
+rmc-ui-intel-retrieve-items = [color=#5B88B0]Retrieve items:[/color]
+rmc-ui-intel-miscellaneous = [color=#5B88B0]Miscellaneous:[/color]
+rmc-ui-intel-analyze-chemicals = [color=#5B88B0]Analyze chemicals:[/color]
+rmc-ui-intel-rescue-survivors = [color=#5B88B0]Rescue survivors:[/color]
+rmc-ui-intel-recover-corpses = [color=#5B88B0]Recover corpses:[/color]
+rmc-ui-intel-colony-comms = [color=#5B88B0]Colony communications:[/color]
+rmc-ui-intel-colony-power = [color=#5B88B0]Colony power:[/color]
+rmc-ui-intel-clues = [bold]Clues[/bold]
+rmc-ui-intel-points-value = { $value }
+rmc-ui-intel-tier-value = { $value }
+rmc-ui-intel-total-credits = Total earned credits: { $value }
+rmc-ui-intel-progress = { $current } / { $total }
+rmc-ui-intel-infinite-progress = { $current } / ∞
+rmc-ui-intel-colony-status =
+    { $online ->
+        [true] Online.
+       *[false] Offline.
+    }
+
+## Tech Control Console
+
+rmc-ui-tech-tier-header = [font size=14][bold]Tier: { $tier }[/bold][/font]
+# cmu edit start: the tech console shows the combined objective + intel pool
+rmc-ui-tech-points = [font size=14][bold]Points (objective + intel): { $points }[/bold][/font]
+rmc-ui-tech-points-value = Points (objective + intel): { $value }
+# cmu edit end
+rmc-ui-tech-repurchasable = Repurchasable
+rmc-ui-tech-incremental-price = Incremental price: +{ $increase } per purchase
+rmc-ui-tech-purchase-button = Purchase
+rmc-ui-tech-information-header = [bold]Information[/bold]
+rmc-ui-tech-name-label = [color=#5B88B0]Name:[/color]
+rmc-ui-tech-description-label = [color=#5B88B0]Description:[/color]
+rmc-ui-tech-cost-label = [color=#5B88B0]Cost:[/color]
+rmc-ui-tech-statistics-label = [color=#5B88B0]Statistics:[/color]
