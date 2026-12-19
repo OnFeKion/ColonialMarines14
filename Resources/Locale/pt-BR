@@ -1,11 +1,33 @@
-cm-entrenching-start-digging = You start digging
-cm-entrenching-begin-filling = You begin filling the sandbags
-cm-entrenching-stop-digging = You stop digging
-cm-entrenching-dismantle = You start removing the individual sandbags
-cm-entrenching-start-mound = You start piling up the dirt
-cm-entrenching-dismantle-mound = You start flattening the dirt mound
-cm-entrenching-begin-hesco-fill = You begin packing dirt into the HESCO basket
-cm-entrenching-begin-hesco-raise = You begin raising the HESCO basket higher
-cm-entrenching-hesco-armed-disassemble = The HESCO basket is ready to be disassembled with an entrenching tool
-cm-entrenching-begin-hesco-disassemble = You begin taking the HESCO basket apart
-barricade-anchored-too-close = This is too close to the nearby { $barricade }.
+# cmu edit start
+ui-options-header-rmc = CM14
+
+# cmu edit end
+
+ui-options-function-rmc-activate-attachable-barrel = Activate barrel attachment
+ui-options-function-rmc-activate-attachable-rail = Activate rail attachment
+ui-options-function-rmc-activate-attachable-stock = Activate stock attachment
+ui-options-function-rmc-activate-attachable-underbarrel = Activate underbarrel attachment
+ui-options-function-rmc-field-strip-held-item = Field strip held item
+ui-options-function-rmc-cycle-fire-mode = Cycle firemode
+ui-options-function-cm-unique-action = Unique action
+ui-options-function-cm-holster-primary = Unholster
+ui-options-function-cm-holster-secondary = Unholster secondary
+ui-options-function-cm-holster-tertiary = Unholster tertiary
+ui-options-function-cm-holster-quaternary = Unholster quaternary
+ui-options-function-rmc-pick-up-dropped-items = Pick up dropped items
+ui-options-function-rmc-interact-with-other-hand = Interact with other hand
+ui-options-function-rmc-rest = Rest
+# cmu edit start: lore names
+ui-options-header-rmc-xeno = Xenomorph
+
+# cmu edit end
+
+# cmu edit start: lore names
+ui-options-function-cm-xeno-wide-swing = Xenomorph thrust attack
+ui-options-function-rmc-xeno-rest = Xenomorph Rest
+
+# cmu edit end
+
+ui-options-function-smart-equip-uniform = Smart-equip to uniform
+ui-options-function-smart-equip-armor = Smart-equip to armor
+ui-options-function-smart-equip-helmet = Smart-equip to helmet
