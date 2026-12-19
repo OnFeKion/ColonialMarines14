@@ -1,6 +1,4 @@
-cmd-setafkconfirmationsound-desc = Sets the sound played by the AFK confirmation window.
-cmd-setafkconfirmationsound-help = Usage: setafkconfirmationsound <respath>
-cmd-setafkconfirmationsound-invalid-arguments = Expected exactly one resource path argument.
-cmd-setafkconfirmationsound-not-rooted = Resource path must start with /.
-cmd-setafkconfirmationsound-success = AFK confirmation sound set to { $path }.
-cmd-setafkconfirmationsound-hint = Sound resource path
+﻿cmd-setbatterypercent-desc = Drains or recharges a battery by entity uid and percentage, i.e.: forall with Battery do setbatterypercent $ID 0
+cmd-setbatterypercent-help = Usage: setbatterypercent <id> <percent>
+cmd-setbatterypercent-battery-not-found = No battery found with id { $id }.
+cmd-setbatterypercent-not-valid-percent = { $arg } is not a valid float (percentage).
