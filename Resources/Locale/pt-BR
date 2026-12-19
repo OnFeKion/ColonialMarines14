@@ -1,24 +1,28 @@
-verb-categories-antag = Antag ctrl
-admin-verb-make-traitor = Make the target into a traitor.
-admin-verb-make-initial-infected = Make the target into an Initial Infected.
-admin-verb-make-zombie = Zombifies the target immediately.
-admin-verb-make-nuclear-operative = Make target into a lone Nuclear Operative.
-admin-verb-make-pirate = Make the target into a pirate. Note this doesn't configure the game rule.
-admin-verb-make-head-rev = Make the target into a Head Revolutionary.
-admin-verb-make-thief = Make the target into a thief.
-admin-verb-make-paradox-clone = Create a Paradox Clone ghost role of the target.
-admin-verb-make-wizard = Make the target into a Wizard.
-admin-verb-make-space-ninja = Make the target into a Space Ninja.
-admin-verb-make-changeling = Make the target into a Changeling.
-admin-verb-text-make-traitor = Make Traitor
-admin-verb-text-make-initial-infected = Make Initial Infected
-admin-verb-text-make-zombie = Make Zombie
-admin-verb-text-make-nuclear-operative = Make Nuclear Operative
-admin-verb-text-make-pirate = Make Pirate
-admin-verb-text-make-head-rev = Make Head Rev
-admin-verb-text-make-thief = Make Thief
-admin-verb-text-make-paradox-clone = Create Paradox Clone
-admin-verb-text-make-wizard = Make Wizard
-admin-verb-text-make-space-ninja = Make Ninja
-admin-verb-text-make-changeling = Make Changeling (WIP)
-admin-overlay-antag-classic = ANTAG
+bwoink-user-title = Admin Message
+bwoink-admin-title = Admin Help
+bwoink-system-starmute-message-no-other-users = *System: Nobody is available to receive your message. Try pinging Game Admins on Discord.
+bwoink-system-introductory-header = Before you send this:
+bwoink-system-introductory-message =
+    • Describe the issue in detail - the admin wasn't there when it happened.
+    • Don't ask for special events, or for other players to be punished.
+    • Bugs and other non-rule issues go to Discord or GitHub, not here.
+    • Messages are relayed to admins on Discord - a reply here isn't guaranteed.
+    • Misusing this system can lead to disciplinary action.
+bwoink-system-typing-indicator =
+    { $players } { $count ->
+        [one] is
+       *[other] are
+    } typing...
+admin-ahelp-admin-only = Admin Only
+admin-ahelp-admin-only-tooltip =
+    If checked, then the message won't be visible for the player,
+    but will be visible for other admins and still will be Discord relayed.
+admin-bwoink-play-sound = Bwoink?
+bwoink-title-none-selected = None selected
+bwoink-system-rate-limited = System: you are sending messages too quickly.
+bwoink-system-player-disconnecting = has disconnected.
+bwoink-system-player-reconnecting = has reconnected.
+bwoink-system-player-banned = has been banned for: { $banReason }
+bwoink-message-admin-only = (Admin Only)
+bwoink-message-silent = (S)
+bwoink-message-name-link = (?)
