@@ -1,8 +1,3 @@
-﻿### Strings for link buttons shown in the launcher's server description.
-
-info-link-discord = Discord
-info-link-forum = Forum
-info-link-github = GitHub
-info-link-website = Website
-info-link-wiki = Wiki
-info-link-telegram = Telegram
+server-updates-received = Server update has been received. The server will automatically restart to update when a new round starts.
+server-updates-shutdown = Server is currently reloading for an update.
+server-updates-shutdown-uptime = Server is currently restarting for a periodic maintenance cleanup.
