@@ -1,2 +1,1 @@
-subfloor-anchor-failure = { CAPITALIZE(THE($entity)) } can't be anchored here!
-subfloor-unanchor-failure = { CAPITALIZE(THE($entity)) } can't be unanchored here!
+﻿suicide-prevented = You tried to suicide, but only your spirit escapes.
