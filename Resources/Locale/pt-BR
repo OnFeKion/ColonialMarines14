@@ -1,6 +1,5 @@
-defibrillator-not-on = The defibrillator isn't turned on.
-defibrillator-no-mind = No intelligence pattern can be detected in patient's brain. Further attempts futile.
-defibrillator-rotten = Body decomposition detected: resuscitation failed.
-defibrillator-unrevivable = This patient is unable to be revived due to a unique body composition.
-defibrillator-xeno = Why would you want to bring this thing back!?
-defibrillator-not-living = Warning: Defibrillation target was an inanimate object. Consider retargeting.
+﻿medical-item-finished-using = You have finished healing with the {$item}.
+medical-item-cant-use = There is no damage you can heal with the { $item }.
+medical-item-stop-bleeding = { CAPITALIZE($target) } has stopped bleeding.
+medical-item-stop-bleeding-self = You have stopped bleeding.
+medical-item-popup-target = { CAPITALIZE(THE($user)) } is trying to heal you with the { $item }!
