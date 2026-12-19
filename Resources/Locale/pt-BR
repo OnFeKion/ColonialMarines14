@@ -1,9 +1,15 @@
-objective-condition-steal-title-no-owner = Steal the { $itemName }.
-objective-condition-steal-title-alive-no-owner = Steal { $itemName }.
-objective-condition-steal-title = Steal the { $owner }'s { $itemName }.
-objective-condition-steal-description = We need you to steal { $itemName }. Don't get caught.
-objective-condition-steal-station = station
-objective-condition-steal-Ian = head of personnel's corgi
-objective-condition-thief-description = The { $itemName } would be a great addition to my collection!
-objective-condition-thief-animal-description = The { $itemName } would be a great addition to my collection! Most importantly, alive.
-objective-condition-thief-multiply-description = I need to get { $count } { MAKEPLURAL($itemName) } (any) and take them with me.
+objectives-round-end-result =
+    { $count ->
+        [one] There was one { $agent }.
+       *[other] There were { $count } { MAKEPLURAL($agent) }.
+    }
+objectives-round-end-result-in-custody = { $custody } out of { $count } { MAKEPLURAL($agent) } were in custody.
+objectives-player-user-named = [color=White]{ $name }[/color] ([color=gray]{ $user }[/color])
+objectives-player-named = [color=White]{ $name }[/color]
+objectives-no-objectives = { $custody }{ $title } was a { $agent }.
+objectives-with-objectives = { $custody }{ $title } was a { $agent } who had the following objectives:
+objectives-objective-success = { $objective } | [color=green]Success![/color] ({ TOSTRING($progress, "P0") })
+objectives-objective-partial-success = { $objective } | [color=yellow]Partial Success![/color] ({ TOSTRING($progress, "P0") })
+objectives-objective-partial-failure = { $objective } | [color=orange]Partial Failure![/color] ({ TOSTRING($progress, "P0") })
+objectives-objective-fail = { $objective } | [color=red]Failure![/color] ({ TOSTRING($progress, "P0") })
+objectives-in-custody = [bold][color=red]| IN CUSTODY | [/color][/bold]
