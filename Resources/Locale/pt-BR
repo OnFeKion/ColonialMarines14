@@ -1,9 +1,16 @@
-fishing-rod-remove-lure = { $ent } is reeling
-fishing-progress-success = You pull something up from the spot!
-fishing-progress-fail = You missed it...
-fishing-progress-lost-rod = You lost control over the { $ent }!
-fishing-progress-start = Você sente algo se agarrando à isca de pesca! Quando a barra aparecer, aperte Z e ative sua vara de pesca o mais rápido que puder!
-action-fishing-stop = Reel fishing rod
-action-fishing-stop-desc = Reel your fishing rod to pull an object that it attached to, or stop fishing.
-action-fishing-start = Throw fishing lure
-action-fishing-start-desc = Throw lure from the fishing rod to catch something!
+﻿cm-access-colony-public = Colony Public
+cm-access-colony-logistics = Logística da Colônia
+cm-access-colony-engineering = Engenharia da Colônia
+cm-access-colony-research = Pesquisa da Colônia
+cm-access-colony-brig = Colony Brig
+cm-access-colony-medbay = Colony Medbay
+cm-access-colony-command = Comando da Colônia
+rmc-access-colony-armory = Arsenal da colônia
+au-access-prison = Prison Staff
+# cmu edit start: TSEPA renamed to NSPA
+rmc-access-tsepa = NSPA
+rmc-access-tsepa-brig = NSPA Brig
+rmc-access-tsepa-inspector = NSPA Inspector
+
+# cmu edit end
+
