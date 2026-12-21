@@ -1,16 +1,14 @@
-﻿cm-access-colony-public = Colony Public
-cm-access-colony-logistics = Logística da Colônia
-cm-access-colony-engineering = Engenharia da Colônia
-cm-access-colony-research = Pesquisa da Colônia
-cm-access-colony-brig = Colony Brig
-cm-access-colony-medbay = Colony Medbay
-cm-access-colony-command = Comando da Colônia
-rmc-access-colony-armory = Arsenal da colônia
-au-access-prison = Prison Staff
-# cmu edit start: TSEPA renamed to NSPA
-rmc-access-tsepa = NSPA
-rmc-access-tsepa-brig = NSPA Brig
-rmc-access-tsepa-inspector = NSPA Inspector
+﻿# cmu edit start: lore names
+rmc-access-spp-general = General UPP
+rmc-access-spp-medical = UPP Medical
+rmc-access-spp-engineering = Engenharia UPP
+rmc-access-spp-security = Segurança UPP
+rmc-access-spp-armory = UPP Armory
+rmc-access-spp-flight = UPP Flight
+rmc-access-spp-research = UPP Research
+rmc-access-spp-commando = UPP Commando
+rmc-access-spp-leadership = UPP Leadership
+rmc-access-spp-senior-lead = UPP Senior Lead
 
 # cmu edit end
 
